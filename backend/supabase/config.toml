@@ -1,0 +1,10 @@
+project_id = "wnesztwvjgbgeekludgh"
+
+[functions.ai-coach]
+verify_jwt = false
+
+[functions.diet-plan]
+verify_jwt = false
+
+[functions.root-causes]
+verify_jwt = false
